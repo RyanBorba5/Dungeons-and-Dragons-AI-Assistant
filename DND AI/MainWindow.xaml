@@ -1,0 +1,187 @@
+<Window x:Class="DNDAI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="D&amp;D AI" Height="600" Width="1100">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="420" /> <!-- Adjusted to fit combat UI without excessive space -->
+        </Grid.ColumnDefinitions>
+        <!-- Chat Area -->
+        <ScrollViewer x:Name="ChatScrollViewer" Grid.Row="0" Grid.Column="0" VerticalScrollBarVisibility="Auto">
+            <RichTextBox x:Name="ChatArea"
+                         IsReadOnly="True"
+                         VerticalAlignment="Stretch"
+                         FontFamily="Consolas"
+                         FontSize="12"
+                         Background="LightGray"
+                         Foreground="Black"
+                         Margin="0"/>
+        </ScrollViewer>
+        <!-- Input Area -->
+        <Grid Grid.Row="1" Grid.Column="0" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <TextBox x:Name="InputBox" 
+                     Grid.Column="0"
+                     Height="60" 
+                     TextWrapping="Wrap" 
+                     AcceptsReturn="True"
+                     VerticalAlignment="Top"
+                     FontFamily="Consolas"
+                     FontSize="12"/>
+            <Button x:Name="SendButton" 
+                    Grid.Column="1" 
+                    Content="Send" 
+                    Width="80" 
+                    Height="60" 
+                    Margin="10,0,0,0"
+                    Click="SendButton_Click"/>
+        </Grid>
+        <!-- Button Row -->
+        <Grid Grid.Row="2" Grid.Column="0" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button x:Name="CustomInstructionsButton" 
+                    Grid.Column="0" 
+                    Content="Edit Custom Instructions" 
+                    Width="150" 
+                    Height="30"
+                    Margin="0,0,10,0"
+                    Click="CustomInstructionsButton_Click"/>
+            <TextBox x:Name="DiceExpression" 
+                     Grid.Column="1" 
+                     Width="100" 
+                     Height="30"
+                     Margin="0,0,10,0"
+                     Text="1d20" />
+            <Button x:Name="RollDiceButton" 
+                    Grid.Column="2" 
+                    Content="Roll" 
+                    Width="60" 
+                    Height="30"
+                    Click="RollDiceButton_Click"/>
+        </Grid>
+        <!-- Character Sheet with Tabs -->
+        <TabControl Grid.Column="1" Margin="10">
+            <!-- Character Sheet Tab -->
+            <TabItem Header="Character Sheet">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Character Name:" Margin="0,5" />
+                        <TextBox x:Name="CharacterName" Margin="0,5" />
+                        <TextBlock Text="Class:" Margin="0,5" />
+                        <TextBox x:Name="CharacterClass" Margin="0,5" />
+                        <TextBlock Text="Race:" Margin="0,5" />
+                        <TextBox x:Name="CharacterRace" Margin="0,5" />
+                        <TextBlock Text="Level:" Margin="0,5" />
+                        <TextBox x:Name="CharacterLevel" Margin="0,5" />
+                        <StackPanel Orientation="Vertical" Margin="0,10,0,0">
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="HP:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatHP" Width="50" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="AC:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatAC" Width="40" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="STR:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatStrength" Width="40" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="DEX:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatDexterity" Width="40" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="CON:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatConstitution" Width="40" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="INT:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatIntelligence" Width="40" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="WIS:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatWisdom" Width="40" Margin="2"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,2">
+                                <Label Content="CHA:" VerticalAlignment="Center" Width="50"/>
+                                <TextBox x:Name="StatCharisma" Width="40" Margin="2"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <Button Content="Save Changes" Click="SaveCharacterChanges_Click" Margin="0,20" />
+                        <!-- Combat Tracker -->
+                        <TextBlock Text="Combat Tracker" FontWeight="Bold" FontSize="16" Margin="0,10,0,0" />
+                        <ListView x:Name="CombatantsList" Height="150" Margin="0,5,0,0">
+                            <ListView.View>
+                                <GridView>
+                                    <GridViewColumn Header="Name" Width="100" DisplayMemberBinding="{Binding Name}"/>
+                                    <GridViewColumn Header="Init" Width="50" DisplayMemberBinding="{Binding Initiative}"/>
+                                    <GridViewColumn Header="HP" Width="50" DisplayMemberBinding="{Binding HP}"/>
+                                    <GridViewColumn Header="Status" Width="80" DisplayMemberBinding="{Binding Status}"/>
+                                </GridView>
+                            </ListView.View>
+                        </ListView>
+                        <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                            <Button x:Name="AddCombatantButton" Content="Add Combatant" Width="100" Margin="0,0,5,0" Click="AddCombatantButton_Click"/>
+                            <Button x:Name="StartCombatButton" Content="Start Combat" Width="100" Margin="0,0,5,0" Click="StartCombatButton_Click"/>
+                            <Button x:Name="NextTurnButton" Content="Next Turn" Width="100" Margin="0,0,5,0" Click="NextTurnButton_Click"/>
+                            <Button x:Name="EndCombatButton" Content="End Combat" Width="100" Click="EndCombatButton_Click"/>
+                        </StackPanel>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+            <!-- Notes 1 Tab -->
+            <TabItem Header="Notes 1">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+                        <TextBox x:Name="Notes1" TextWrapping="Wrap" AcceptsReturn="True" VerticalAlignment="Stretch" />
+                    </ScrollViewer>
+                    <Button Grid.Row="1" Content="Save Changes" Click="SaveCharacterChanges_Click" Margin="0,10,0,0" />
+                </Grid>
+            </TabItem>
+            <!-- Notes 2 Tab -->
+            <TabItem Header="Notes 2">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+                        <TextBox x:Name="Notes2" TextWrapping="Wrap" AcceptsReturn="True" VerticalAlignment="Stretch" />
+                    </ScrollViewer>
+                    <Button Grid.Row="1" Content="Save Changes" Click="SaveCharacterChanges_Click" Margin="0,10,0,0" />
+                </Grid>
+            </TabItem>
+            <!-- Notes 3 Tab -->
+            <TabItem Header="Notes 3">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+                        <TextBox x:Name="Notes3" TextWrapping="Wrap" AcceptsReturn="True" VerticalAlignment="Stretch" />
+                    </ScrollViewer>
+                    <Button Grid.Row="1" Content="Save Changes" Click="SaveCharacterChanges_Click" Margin="0,10,0,0" />
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

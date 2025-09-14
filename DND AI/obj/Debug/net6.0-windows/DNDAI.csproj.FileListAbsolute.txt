@@ -1,0 +1,105 @@
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\DNDAI.exe
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\DNDAI.deps.json
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\DNDAI.runtimeconfig.json
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\DNDAI.pdb
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\EntityFramework.SqlServer.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\EntityFramework.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\System.Data.SQLite.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\System.Data.SQLite.EF6.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.csproj.AssemblyReference.cache
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI_MarkupCompile.cache
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.g.resources
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.AssemblyInfoInputs.cache
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.AssemblyInfo.cs
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.csproj.CoreCompileInputs.cache
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.csproj.Up2Date
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\refint\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.pdb
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\DNDAI.genruntimeconfig.cache
+C:\Users\Hungr\Desktop\DND AI\DNDAI\obj\Debug\net6.0-windows\ref\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\DNDAI.exe
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\DNDAI.deps.json
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\DNDAI.runtimeconfig.json
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\DNDAI.pdb
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\EntityFramework.SqlServer.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\EntityFramework.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\System.Data.SQLite.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\System.Data.SQLite.EF6.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\DND AI\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.csproj.AssemblyReference.cache
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI_MarkupCompile.cache
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.g.resources
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.AssemblyInfoInputs.cache
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.AssemblyInfo.cs
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.csproj.CoreCompileInputs.cache
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.csproj.Up2Date
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\refint\DNDAI.dll
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.pdb
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\DNDAI.genruntimeconfig.cache
+C:\Users\Hungr\Desktop\DND AI\obj\Debug\net6.0-windows\ref\DNDAI.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\DNDAI.exe
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\DNDAI.deps.json
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\DNDAI.runtimeconfig.json
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\DNDAI.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\DNDAI.pdb
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\EntityFramework.SqlServer.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\EntityFramework.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\System.Data.SQLite.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\System.Data.SQLite.EF6.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.csproj.AssemblyReference.cache
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI_MarkupCompile.cache
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.g.resources
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.AssemblyInfoInputs.cache
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.AssemblyInfo.cs
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.csproj.CoreCompileInputs.cache
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.csproj.Up2Date
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\refint\DNDAI.dll
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.pdb
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\DNDAI.genruntimeconfig.cache
+C:\Users\Hungr\Desktop\Coding Projects\DND AI\obj\Debug\net6.0-windows\ref\DNDAI.dll
